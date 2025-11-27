@@ -1,0 +1,9 @@
+[2025-11-17 23:37:09,034] [INFO] [root:<module>:9] - ==================== Starting Program ====================
+
+[2025-11-17 23:37:09,035] [INFO] [root:_load_text:14] - Loading text files....
+[2025-11-17 23:37:09,038] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-17 23:37:09,038] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-17 23:37:09,039] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-17 23:37:09,039] [INFO] [root:_load_text:32] - Loading text files done.
+[2025-11-17 23:37:09,039] [INFO] [root:<module>:11] - 
+==================== Ending Program ====================

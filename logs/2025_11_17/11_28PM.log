@@ -1,0 +1,4 @@
+[2025-11-17 23:29:01,651] [INFO] [root:<module>:9] - ==================== Starting Program ====================
+
+[2025-11-17 23:29:01,652] [INFO] [root:_load_text:14] - Loading text files....
+[2025-11-17 23:29:01,655] [ERROR] [root:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\data_loader.py] line number:[24] Error Message:['Document' object is not subscriptable]

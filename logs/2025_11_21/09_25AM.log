@@ -1,0 +1,9 @@
+[2025-11-21 09:25:22,024] [ERROR] [src.custome_exception:_initialize_store:42] - Failed initializing vector store
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py", line 32, in _initialize_store
+    os.makedirs(self.persist_path, exist_ok=True)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen os>", line 213, in makedirs
+  File "<frozen ntpath>", line 227, in split
+TypeError: expected str, bytes or os.PathLike object, not tuple
+[2025-11-21 09:25:22,025] [ERROR] [src.custome_exception:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[32] Error Message:[expected str, bytes or os.PathLike object, not tuple]

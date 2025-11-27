@@ -1,0 +1,51 @@
+[2025-11-21 11:12:14,874] [INFO] [root:<module>:11] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:12:14,875] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-21 11:12:14,877] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-21 11:12:14,877] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-21 11:12:14,877] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-21 11:12:14,878] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading text files.
+[2025-11-21 11:12:14,878] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-21 11:12:15,202] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-21 11:12:15,202] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-21 11:12:15,202] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading pdf files.
+[2025-11-21 11:12:15,202] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-21 11:12:15,204] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:12:15,204] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-21 11:12:17,895] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-21 11:12:17,895] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-21 11:12:17,895] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading xlsx files.
+[2025-11-21 11:12:17,896] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-21 11:12:17,897] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:12:17,897] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-21 11:12:17,898] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:12:17,898] [INFO] [root:<module>:14] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:12:17,899] [INFO] [root:<module>:22] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:12:17,900] [INFO] [sentence_transformers.SentenceTransformer:__init__:219] - Use pytorch device_name: cpu
+[2025-11-21 11:12:17,900] [INFO] [sentence_transformers.SentenceTransformer:__init__:227] - Load pretrained SentenceTransformer: D:\Programming\ML\End-to-End\GenAi\HuggingFace\huggingface_models\unknown\sentence-similarity\sentence-transformers_all-MiniLM-L6-v2
+[2025-11-21 11:12:18,043] [INFO] [src.custome_exception:_doc_chunks:23] - Chunking the documents...
+[2025-11-21 11:12:18,049] [INFO] [src.custome_exception:_doc_chunks:38] - Finished documents chunking with length of 29 chunk.
+[2025-11-21 11:12:18,049] [INFO] [src.custome_exception:_chunks_embedding:51] - Embedding the chunks...
+[2025-11-21 11:12:18,865] [INFO] [src.custome_exception:_chunks_embedding:61] - Finished Embeddings.
+[2025-11-21 11:12:18,865] [INFO] [root:<module>:27] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:12:18,865] [INFO] [root:<module>:35] - 
+>>>>>>>>>>>>>>>>>>>> stage Vector Store stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:12:18,895] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 11:12:19,636] [INFO] [src.custome_exception:_initialize_store:48] - Vector store initialized. Collection: my_collection
+[2025-11-21 11:12:19,639] [INFO] [src.custome_exception:_initialize_store:49] - Existing documents in collection: 0
+[2025-11-21 11:12:20,033] [ERROR] [src.custome_exception:add_to_store:90] - Failed initializing vector store
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py", line 84, in add_to_store
+    self.client.persist()
+    ^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Client' object has no attribute 'persist'
+[2025-11-21 11:12:20,036] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[84] Error Message:['Client' object has no attribute 'persist']
+[2025-11-21 11:12:20,036] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\main.py] line number:[36] Error Message:[Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[84] Error Message:['Client' object has no attribute 'persist']]

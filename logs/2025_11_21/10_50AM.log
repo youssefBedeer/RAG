@@ -1,0 +1,75 @@
+[2025-11-21 10:50:47,820] [INFO] [root:<module>:11] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:50:47,821] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-21 10:50:47,823] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-21 10:50:47,823] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-21 10:50:47,823] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-21 10:50:47,824] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading text files.
+[2025-11-21 10:50:47,824] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-21 10:50:48,181] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-21 10:50:48,181] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-21 10:50:48,182] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading pdf files.
+[2025-11-21 10:50:48,182] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-21 10:50:48,183] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:50:48,184] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-21 10:50:51,090] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-21 10:50:51,090] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-21 10:50:51,091] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading xlsx files.
+[2025-11-21 10:50:51,091] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-21 10:50:51,092] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:50:51,092] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-21 10:50:51,094] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:50:51,094] [INFO] [root:<module>:14] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:50:51,094] [INFO] [root:<module>:22] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:50:51,096] [INFO] [sentence_transformers.SentenceTransformer:__init__:219] - Use pytorch device_name: cpu
+[2025-11-21 10:50:51,096] [INFO] [sentence_transformers.SentenceTransformer:__init__:227] - Load pretrained SentenceTransformer: D:\Programming\ML\End-to-End\GenAi\HuggingFace\huggingface_models\unknown\sentence-similarity\sentence-transformers_all-MiniLM-L6-v2
+[2025-11-21 10:50:51,257] [INFO] [src.custome_exception:_doc_chunks:23] - Chunking the documents...
+[2025-11-21 10:50:51,263] [INFO] [src.custome_exception:_doc_chunks:38] - Finished documents chunking with length of 29 chunk.
+[2025-11-21 10:50:51,264] [INFO] [src.custome_exception:_chunks_embedding:50] - Embedding the chunks...
+[2025-11-21 10:50:52,294] [INFO] [src.custome_exception:_chunks_embedding:60] - Finished Embeddings.
+[2025-11-21 10:50:52,294] [INFO] [root:<module>:27] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:50:52,294] [INFO] [root:<module>:35] - 
+>>>>>>>>>>>>>>>>>>>> stage Vector Store stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:50:52,331] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 10:50:52,588] [INFO] [src.custome_exception:_initialize_store:42] - Vector store initialized. Collection: my_collection
+[2025-11-21 10:50:52,591] [INFO] [src.custome_exception:_initialize_store:43] - Existing documents in collection: 0
+[2025-11-21 10:50:52,591] [ERROR] [src.custome_exception:add_to_store:65] - lenght of texts ======> 1
+[2025-11-21 10:50:52,592] [ERROR] [src.custome_exception:add_to_store:85] - Failed initializing vector store
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py", line 70, in add_to_store
+    self.collection.add(
+    ~~~~~~~~~~~~~~~~~~~^
+        documents = self.texts,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    
+    
+    )
+    ^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\Collection.py", line 86, in add
+    add_request = self._validate_and_prepare_add_request(
+        ids=ids,
+    ...<4 lines>...
+        uris=uris,
+    )
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\CollectionCommon.py", line 103, in wrapper
+    return func(self, *args, **kwargs)
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\CollectionCommon.py", line 235, in _validate_and_prepare_add_request
+    validate_insert_record_set(record_set=add_records)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\types.py", line 434, in validate_insert_record_set
+    _validate_record_set_length_consistency(record_set)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\types.py", line 461, in _validate_record_set_length_consistency
+    raise ValueError(f"Unequal lengths for fields: {error_str}")
+ValueError: Unequal lengths for fields: ids: 1, metadatas: 1, embeddings: 29, documents: 1 in add.
+[2025-11-21 10:50:52,595] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[70] Error Message:[Unequal lengths for fields: ids: 1, metadatas: 1, embeddings: 29, documents: 1 in add.]
+[2025-11-21 10:50:52,595] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\main.py] line number:[36] Error Message:[Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[70] Error Message:[Unequal lengths for fields: ids: 1, metadatas: 1, embeddings: 29, documents: 1 in add.]]

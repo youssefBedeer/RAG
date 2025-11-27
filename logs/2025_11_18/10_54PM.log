@@ -1,0 +1,41 @@
+[2025-11-18 22:55:07,819] [INFO] [root:<module>:10] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:55:07,819] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-18 22:55:07,821] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-18 22:55:07,822] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-18 22:55:07,822] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-18 22:55:07,823] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading text files.
+[2025-11-18 22:55:07,823] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-18 22:55:08,029] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-18 22:55:08,029] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-18 22:55:08,029] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading pdf files.
+[2025-11-18 22:55:08,030] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-18 22:55:08,031] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:55:08,031] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-18 22:55:19,145] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-18 22:55:19,145] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-18 22:55:19,145] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading xlsx files.
+[2025-11-18 22:55:19,146] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-18 22:55:19,147] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:55:19,147] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-18 22:55:19,148] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:55:19,148] [INFO] [root:<module>:13] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:55:19,148] [INFO] [root:<module>:21] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:55:19,150] [INFO] [sentence_transformers.SentenceTransformer:__init__:219] - Use pytorch device_name: cpu
+[2025-11-18 22:55:19,150] [INFO] [sentence_transformers.SentenceTransformer:__init__:227] - Load pretrained SentenceTransformer: D:\Programming\ML\End-to-End\GenAi\HuggingFace\huggingface_models\unknown\sentence-similarity\sentence-transformers_all-MiniLM-L6-v2
+[2025-11-18 22:55:19,315] [INFO] [src.custome_exception:_doc_chunks:15] - Chunking the documents...
+[2025-11-18 22:55:19,322] [INFO] [src.custome_exception:_doc_chunks:26] - Finished documents chunking with length of 49 chunk.
+[2025-11-18 22:55:19,322] [INFO] [src.custome_exception:_chunks_embedding:35] - Embedding the chunks...
+[2025-11-18 22:55:19,323] [ERROR] [src.custome_exception:_chunks_embedding:42] - chunks_embedding method Failed.
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\embeddings.py", line 38, in _chunks_embedding
+    logger.info(chunks[0])
+                ~~~~~~^^^
+TypeError: 'NoneType' object is not subscriptable
+[2025-11-18 22:55:19,324] [ERROR] [src.custome_exception:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\embeddings.py] line number:[38] Error Message:['NoneType' object is not subscriptable]
+[2025-11-18 22:55:19,324] [ERROR] [src.custome_exception:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\main.py] line number:[22] Error Message:[Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\embeddings.py] line number:[38] Error Message:['NoneType' object is not subscriptable]]

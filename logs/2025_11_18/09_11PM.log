@@ -1,0 +1,20 @@
+[2025-11-18 21:11:38,021] [INFO] [root:<module>:9] - ==================== Starting Program ====================
+
+[2025-11-18 21:11:38,021] [INFO] [src.custome_exception:_generic_loader:15] - Loading text files...
+[2025-11-18 21:11:38,039] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-18 21:11:38,040] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-18 21:11:38,040] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-18 21:11:38,040] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading text files.
+[2025-11-18 21:11:38,041] [INFO] [src.custome_exception:_generic_loader:15] - Loading pdf files...
+[2025-11-18 21:11:38,489] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-18 21:11:38,489] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-18 21:11:38,489] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading pdf files.
+[2025-11-18 21:11:38,489] [INFO] [src.custome_exception:_generic_loader:15] - Loading xlsx files...
+[2025-11-18 21:11:45,310] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-18 21:11:45,310] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-18 21:11:45,310] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading xlsx files.
+[2025-11-18 21:11:45,311] [INFO] [src.custome_exception:_generic_loader:15] - Loading json files...
+[2025-11-18 21:11:45,312] [WARNING] [src.custome_exception:_generic_loader:28] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 21:11:45,312] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading json files.
+[2025-11-18 21:11:45,312] [INFO] [root:<module>:11] - 
+==================== Ending Program ====================

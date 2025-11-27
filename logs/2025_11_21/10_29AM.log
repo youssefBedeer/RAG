@@ -1,0 +1,120 @@
+[2025-11-21 10:29:15,040] [INFO] [root:<module>:11] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:29:15,040] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-21 10:29:15,042] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-21 10:29:15,042] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-21 10:29:15,042] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-21 10:29:15,043] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading text files.
+[2025-11-21 10:29:15,043] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-21 10:29:15,360] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-21 10:29:15,360] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-21 10:29:15,361] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading pdf files.
+[2025-11-21 10:29:15,361] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-21 10:29:15,362] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:29:15,362] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-21 10:29:18,117] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-21 10:29:18,117] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-21 10:29:18,117] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading xlsx files.
+[2025-11-21 10:29:18,117] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-21 10:29:18,118] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:29:18,119] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-21 10:29:18,120] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 10:29:18,120] [INFO] [root:<module>:14] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:29:18,120] [INFO] [root:<module>:22] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:29:18,121] [INFO] [sentence_transformers.SentenceTransformer:__init__:219] - Use pytorch device_name: cpu
+[2025-11-21 10:29:18,122] [INFO] [sentence_transformers.SentenceTransformer:__init__:227] - Load pretrained SentenceTransformer: D:\Programming\ML\End-to-End\GenAi\HuggingFace\huggingface_models\unknown\sentence-similarity\sentence-transformers_all-MiniLM-L6-v2
+[2025-11-21 10:29:18,257] [INFO] [src.custome_exception:_doc_chunks:23] - Chunking the documents...
+[2025-11-21 10:29:18,262] [INFO] [src.custome_exception:_doc_chunks:34] - Finished documents chunking with length of 29 chunk.
+[2025-11-21 10:29:18,262] [INFO] [src.custome_exception:_chunks_embedding:44] - Embedding the chunks...
+[2025-11-21 10:29:19,097] [INFO] [src.custome_exception:_chunks_embedding:55] - Finished Embeddings.
+[2025-11-21 10:29:19,097] [INFO] [root:<module>:27] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:29:19,098] [INFO] [root:<module>:35] - 
+>>>>>>>>>>>>>>>>>>>> stage Vector Store stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 10:29:19,129] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 10:29:19,377] [INFO] [src.custome_exception:_initialize_store:39] - Vector store initialized. Collection: my_collection
+[2025-11-21 10:29:19,380] [INFO] [src.custome_exception:_initialize_store:40] - Existing documents in collection: 0
+[2025-11-21 10:29:19,380] [INFO] [src.custome_exception:add_to_store:57] - chunks: 29
+[2025-11-21 10:29:19,380] [INFO] [src.custome_exception:add_to_store:58] - embeddings: 29
+[2025-11-21 10:29:19,381] [ERROR] [src.custome_exception:add_to_store:83] - Failed initializing vector store
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py", line 68, in add_to_store
+    self.collection.add(
+    ~~~~~~~~~~~~~~~~~~~^
+        documents = self.chunks,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    
+    
+    )
+    ^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\Collection.py", line 86, in add
+    add_request = self._validate_and_prepare_add_request(
+        ids=ids,
+    ...<4 lines>...
+        uris=uris,
+    )
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\CollectionCommon.py", line 103, in wrapper
+    return func(self, *args, **kwargs)
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\models\CollectionCommon.py", line 235, in _validate_and_prepare_add_request
+    validate_insert_record_set(record_set=add_records)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\types.py", line 435, in validate_insert_record_set
+    validate_base_record_set(record_set)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\types.py", line 419, in validate_base_record_set
+    validate_documents(
+    ~~~~~~~~~~~~~~~~~~^
+        documents=record_set["documents"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        # If embeddings are present, some documents can be None
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        nullable=(record_set["embeddings"] is not None),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\chromadb\api\types.py", line 1346, in validate_documents
+    raise ValueError(f"Expected document to be a str, got {document}")
+ValueError: Expected document to be a str, got page_content='Machine Learning Basics
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve
+from experience without being explicitly programmed. It focuses on developing computer programs
+that can access data and use it to learn for themselves.
+
+Types of Machine Learning:
+1. Supervised Learning: Learning with labeled data
+2. Unsupervised Learning: Finding patterns in unlabeled data
+3. Reinforcement Learning: Learning through rewards and penalties
+
+Applications include image recognition, speech processing, and recommendation systems' metadata={'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\text_files\\machine_learning.txt'} in add.
+[2025-11-21 10:29:19,429] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[68] Error Message:[Expected document to be a str, got page_content='Machine Learning Basics
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve
+from experience without being explicitly programmed. It focuses on developing computer programs
+that can access data and use it to learn for themselves.
+
+Types of Machine Learning:
+1. Supervised Learning: Learning with labeled data
+2. Unsupervised Learning: Finding patterns in unlabeled data
+3. Reinforcement Learning: Learning through rewards and penalties
+
+Applications include image recognition, speech processing, and recommendation systems' metadata={'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\text_files\\machine_learning.txt'} in add.]
+[2025-11-21 10:29:19,430] [ERROR] [src.custome_exception:__init__:52] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\main.py] line number:[36] Error Message:[Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[68] Error Message:[Expected document to be a str, got page_content='Machine Learning Basics
+
+Machine learning is a subset of artificial intelligence that enables systems to learn and improve
+from experience without being explicitly programmed. It focuses on developing computer programs
+that can access data and use it to learn for themselves.
+
+Types of Machine Learning:
+1. Supervised Learning: Learning with labeled data
+2. Unsupervised Learning: Finding patterns in unlabeled data
+3. Reinforcement Learning: Learning through rewards and penalties
+
+Applications include image recognition, speech processing, and recommendation systems' metadata={'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\text_files\\machine_learning.txt'} in add.]]

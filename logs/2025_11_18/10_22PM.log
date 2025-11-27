@@ -1,0 +1,31 @@
+[2025-11-18 22:23:01,756] [INFO] [root:<module>:10] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:23:01,756] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-18 22:23:01,767] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-18 22:23:01,767] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-18 22:23:01,768] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-18 22:23:01,768] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading text files.
+[2025-11-18 22:23:01,769] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-18 22:23:01,959] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-18 22:23:01,959] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-18 22:23:01,959] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading pdf files.
+[2025-11-18 22:23:01,960] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-18 22:23:01,961] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:23:01,961] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-18 22:23:07,505] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-18 22:23:07,505] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-18 22:23:07,505] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading xlsx files.
+[2025-11-18 22:23:07,506] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-18 22:23:07,507] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:23:07,507] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-18 22:23:07,508] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-18 22:23:07,508] [INFO] [root:<module>:13] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:23:07,509] [INFO] [root:<module>:21] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-18 22:23:07,509] [INFO] [root:<module>:24] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage completed <<<<<<<<<<<<<<<<<<<<
+

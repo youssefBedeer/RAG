@@ -1,0 +1,36 @@
+[2025-11-18 21:07:25,866] [INFO] [root:<module>:9] - ==================== Starting Program ====================
+
+[2025-11-18 21:07:25,866] [INFO] [src.custome_exception:_generic_loader:15] - Loading text files...
+[2025-11-18 21:07:25,868] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-18 21:07:25,868] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-18 21:07:25,868] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-18 21:07:25,868] [INFO] [src.custome_exception:_generic_loader:44] - Finished loading text files.
+[2025-11-18 21:07:25,869] [INFO] [src.custome_exception:_generic_loader:15] - Loading pdf files...
+[2025-11-18 21:07:25,873] [ERROR] [langchain_community.document_loaders.directory:_lazy_load_file:232] - Error loading file D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-18 21:07:25,873] [ERROR] [src.custome_exception:_generic_loader:41] - Failed loading pdf files.
+Traceback (most recent call last):
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 43, in lazy_load
+    text = f.read()
+  File "C:\Users\bedee\miniconda3\Lib\encodings\cp1252.py", line 23, in decode
+    return codecs.charmap_decode(input,self.errors,decoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeDecodeError: 'charmap' codec can't decode byte 0x9d in position 872: character maps to <undefined>
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\data_loader.py", line 24, in _generic_loader
+    docs = loader.load()
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\directory.py", line 117, in load
+    return list(self.lazy_load())
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\directory.py", line 195, in lazy_load
+    yield from self._lazy_load_file(i, p, pbar)
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\directory.py", line 233, in _lazy_load_file
+    raise e
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\directory.py", line 223, in _lazy_load_file
+    for subdoc in loader.lazy_load():
+                  ~~~~~~~~~~~~~~~~^^
+  File "d:\Programming\ML\Agentic Ai course\RAG\.venv\Lib\site-packages\langchain_community\document_loaders\text.py", line 56, in lazy_load
+    raise RuntimeError(f"Error loading {self.file_path}") from e
+RuntimeError: Error loading D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-18 21:07:25,878] [ERROR] [src.custome_exception:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\data_loader.py] line number:[24] Error Message:[Error loading D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf]

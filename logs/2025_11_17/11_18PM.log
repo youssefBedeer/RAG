@@ -1,0 +1,4 @@
+[2025-11-17 23:18:20,710] [INFO] [root:<module>:9] - %20s Starting Program
+[2025-11-17 23:18:20,711] [INFO] [root:_load_text:14] - Loading text files....
+[2025-11-17 23:18:20,714] [INFO] [root:_load_text:26] - Loading text files done. 
+[2025-11-17 23:18:20,715] [INFO] [root:<module>:11] - %20s Ending Program

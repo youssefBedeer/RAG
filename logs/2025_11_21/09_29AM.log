@@ -1,0 +1,12 @@
+[2025-11-21 09:29:03,051] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 09:29:04,600] [INFO] [src.custome_exception:_initialize_store:38] - Vector store initialized. Collection: my_collection
+[2025-11-21 09:29:04,600] [ERROR] [src.custome_exception:_initialize_store:42] - Failed initializing vector store
+Traceback (most recent call last):
+  File "D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py", line 39, in _initialize_store
+    logger.info(f"Existing documents in collection: {self.collection_name.count()}")
+                                                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TypeError: count expected at least 1 argument, got 0
+[2025-11-21 09:29:04,602] [ERROR] [src.custome_exception:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\vector_store.py] line number:[39] Error Message:[count expected at least 1 argument, got 0]
+[2025-11-21 09:29:48,382] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 09:29:48,743] [INFO] [src.custome_exception:_initialize_store:38] - Vector store initialized. Collection: my_collection
+[2025-11-21 09:29:48,823] [INFO] [src.custome_exception:_initialize_store:39] - Existing documents in collection: 0

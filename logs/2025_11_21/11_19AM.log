@@ -1,0 +1,49 @@
+[2025-11-21 11:19:50,688] [INFO] [root:<module>:11] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:19:50,689] [INFO] [src.custome_exception:_generic_loader:14] - Loading text files...
+[2025-11-21 11:19:50,691] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-21 11:19:50,692] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-21 11:19:50,692] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-21 11:19:50,693] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading text files.
+[2025-11-21 11:19:50,693] [INFO] [src.custome_exception:_generic_loader:14] - Loading pdf files...
+[2025-11-21 11:19:51,042] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-21 11:19:51,042] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-21 11:19:51,043] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading pdf files.
+[2025-11-21 11:19:51,043] [INFO] [src.custome_exception:_generic_loader:14] - Loading docx files...
+[2025-11-21 11:19:51,045] [WARNING] [src.custome_exception:_generic_loader:27] - No docx files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:19:51,045] [INFO] [src.custome_exception:_generic_loader:14] - Loading xlsx files...
+[2025-11-21 11:19:53,705] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\FSI-2023-DOWNLOAD.xlsx
+[2025-11-21 11:19:53,705] [INFO] [src.custome_exception:_generic_loader:35] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\excel\Project-Management-Sample-Data.xlsx
+[2025-11-21 11:19:53,705] [INFO] [src.custome_exception:_generic_loader:40] - Finished loading xlsx files.
+[2025-11-21 11:19:53,706] [INFO] [src.custome_exception:_generic_loader:14] - Loading csv files...
+[2025-11-21 11:19:53,707] [WARNING] [src.custome_exception:_generic_loader:27] - No csv files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:19:53,707] [INFO] [src.custome_exception:_generic_loader:14] - Loading json files...
+[2025-11-21 11:19:53,709] [WARNING] [src.custome_exception:_generic_loader:27] - No json files found in: D:\Programming\ML\Agentic Ai course\RAG\data
+[2025-11-21 11:19:53,709] [INFO] [root:<module>:14] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Ingestion stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:19:53,709] [INFO] [root:<module>:22] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:19:53,711] [INFO] [sentence_transformers.SentenceTransformer:__init__:219] - Use pytorch device_name: cpu
+[2025-11-21 11:19:53,711] [INFO] [sentence_transformers.SentenceTransformer:__init__:227] - Load pretrained SentenceTransformer: D:\Programming\ML\End-to-End\GenAi\HuggingFace\huggingface_models\unknown\sentence-similarity\sentence-transformers_all-MiniLM-L6-v2
+[2025-11-21 11:19:53,868] [INFO] [src.custome_exception:_doc_chunks:23] - Chunking the documents...
+[2025-11-21 11:19:53,875] [INFO] [src.custome_exception:_doc_chunks:38] - Finished documents chunking with length of 29 chunk.
+[2025-11-21 11:19:53,876] [INFO] [src.custome_exception:_chunks_embedding:51] - Embedding the chunks...
+[2025-11-21 11:19:54,811] [INFO] [src.custome_exception:_chunks_embedding:61] - Finished Embeddings.
+[2025-11-21 11:19:54,811] [INFO] [root:<module>:27] - 
+>>>>>>>>>>>>>>>>>>>> stage Data Embeddings stage completed <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:19:54,811] [INFO] [root:<module>:35] - 
+>>>>>>>>>>>>>>>>>>>> stage Vector Store stage started <<<<<<<<<<<<<<<<<<<<
+
+[2025-11-21 11:19:54,845] [INFO] [chromadb.telemetry.product.posthog:__init__:22] - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2025-11-21 11:19:55,073] [INFO] [src.custome_exception:_initialize_store:48] - Vector store initialized. Collection: my_collection
+[2025-11-21 11:19:55,113] [INFO] [src.custome_exception:_initialize_store:49] - Existing documents in collection: 29
+[2025-11-21 11:19:55,334] [INFO] [src.custome_exception:add_to_store:84] - Chunks successfully added to vector store.
+[2025-11-21 11:19:56,745] [INFO] [src.custome_exception:similarity_search:98] - query: Machine Learning Basics
+response: {'ids': [['id_0', 'id_24', 'id_23', 'id_27', 'id_1']], 'embeddings': None, 'documents': [['Machine Learning Basics\n\nMachine learning is a subset of artificial intelligence that enables systems to learn and improve\nfrom experience without being explicitly programmed. It focuses on developing computer programs\nthat can access data and use it to learn for themselves.\n\nTypes of Machine Learning:\n1. Supervised Learning: Learning with labeled data\n2. Unsupervised Learning: Finding patterns in unlabeled data\n3. Reinforcement Learning: Learning through rewards and penalties\n\nApplications include image recognition, speech processing, and recommendation systems', 'Project Name Task Name Assigned to Start Date Days Required End Date Progress Marketing Market Research Alice 2024-01-01 00:00:00 13 2024-01-14 00:00:00 0.78 Marketing Content Creation Bob 2024-01-14 00:00:00 14 2024-01-28 00:00:00 1 Marketing Social Media Planning Charlie 2024-01-28 00:00:00 22 2024-02-19 00:00:00 0.45 Marketing Campaign Analysis Daisy 2024-02-18 00:00:00 25 2024-03-14 00:00:00 0 Product Dev Prototype Development Ethan 2024-01-02 00:00:00 18 2024-01-20 00:00:00 1 Product Dev Quality Assurance Fiona 2024-01-20 00:00:00 10 2024-01-30 00:00:00 0.78 Product Dev User Interface Design Gabriel 2024-02-04 00:00:00 25 2024-02-29 00:00:00 0 Customer Svc Service Improvement Hannah 2024-02-01 00:00:00 22 2024-02-23 00:00:00 1 Customer Svc Ticket Resolution Ian 2024-02-24 00:00:00 25 2024-03-20 00:00:00 1 Customer Svc Customer Feedback Julia 2024-03-21 00:00:00 30 2024-04-20 00:00:00 0 Financial Budget Analysis Kevin 2024-02-02 00:00:00 22 2024-02-24 00:00:00 0.1 Financial', 'Excel Sample Data\n\nProject Management Data', '00:00:00 32 2024-03-05 00:00:00 0 Consulting Client Advisory Helen 2024-03-06 00:00:00 25 2024-03-31 00:00:00 0 Training Employee Training Isaac 2024-01-04 00:00:00 27 2024-01-31 00:00:00 0.8 Training Certification Programs Jane 2024-01-28 00:00:00 30 2024-02-27 00:00:00 0 Training Skill Development Kyle 2024-02-28 00:00:00 22 2024-03-21 00:00:00 0 Events Event Planning Laura 2024-01-03 00:00:00 25 2024-01-28 00:00:00 0.3 Events Conference Management Mike 2024-02-03 00:00:00 20 2024-02-23 00:00:00 0 Events Sponsorship Coordinatio n Nancy 2024-02-24 00:00:00 35 2024-03-30 00:00:00 0 Logistics Supply Chain Management Oscar 2024-01-03 00:00:00 25 2024-01-28 00:00:00 0.5 Logistics Transportation Planning Patricia 2024-01-29 00:00:00 30 2024-02-28 00:00:00 1 Logistics Inventory Optimization Quentin 2024-03-29 00:00:00 20 2024-04-18 00:00:00 0 Engineering Product Design Rachel 2024-01-02 00:00:00 25 2024-01-27 00:00:00 0.2 Engineering System Integration Sam 2024-02-02 00:00:00 22 2024-02-24', 'Python Programming Introduction\n\nPython is a high-level, interpreted programming language known for its simplicity and readability.\nCreated by Guido van Rossum and first released in 1991, Python has become one of the most popular\nprogramming languages in the world.\n\nKey Features:\n- Easy to learn and use\n- Extensive standard library\n- Cross-platform compatibility\n- Strong community support\n\nPython is widely used in web development, data science, artificial intelligence, and automation.']], 'uris': None, 'included': ['metadatas', 'documents', 'distances'], 'data': None, 'metadatas': [[{'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\text_files\\machine_learning.txt'}, {'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\excel\\Project-Management-Sample-Data.xlsx'}, {'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\excel\\Project-Management-Sample-Data.xlsx'}, {'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\excel\\Project-Management-Sample-Data.xlsx'}, {'source': 'D:\\Programming\\ML\\Agentic Ai course\\RAG\\data\\text_files\\python_intro.txt'}]], 'distances': [[0.5929399728775024, 1.6307179927825928, 1.6430671215057373, 1.64799165725708, 1.666755199432373]]}
+[2025-11-21 11:19:56,745] [INFO] [root:<module>:39] - 
+>>>>>>>>>>>>>>>>>>>> stage Vector Store stage completed <<<<<<<<<<<<<<<<<<<<
+

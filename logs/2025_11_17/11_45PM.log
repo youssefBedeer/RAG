@@ -1,0 +1,13 @@
+[2025-11-17 23:45:42,976] [INFO] [root:<module>:9] - ==================== Starting Program ====================
+
+[2025-11-17 23:45:42,976] [INFO] [root:_load_text:14] - Loading text files....
+[2025-11-17 23:45:42,980] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\machine_learning.txt
+[2025-11-17 23:45:42,980] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\text_files\python_intro.txt
+[2025-11-17 23:45:42,980] [INFO] [root:_load_text:25] - Loaded file: D:\Programming\ML\Agentic Ai course\RAG\data\txt\python_intro.txt
+[2025-11-17 23:45:42,981] [INFO] [root:_load_text:32] - Loading text files done.
+[2025-11-17 23:45:42,981] [INFO] [root:_load_pdfs:37] - Loading PDF files....
+[2025-11-17 23:45:43,272] [INFO] [root:_load_pdfs:51] - Loader file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\short-stories-for-children-ingles-primaria-continuemos-estudiando.pdf
+[2025-11-17 23:45:43,273] [INFO] [root:_load_pdfs:51] - Loader file: D:\Programming\ML\Agentic Ai course\RAG\data\pdfs\tech_assist.pdf
+[2025-11-17 23:45:43,274] [INFO] [root:_load_pdfs:60] - Loading PDFs files done.
+[2025-11-17 23:45:43,274] [INFO] [root:<module>:11] - 
+==================== Ending Program ====================

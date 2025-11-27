@@ -1,0 +1,1 @@
+[2025-11-17 23:07:57,649] [ERROR] [root:__init__:45] - Error occurred in python script name:[D:\Programming\ML\Agentic Ai course\RAG\src\data_loader.py] line number:[21] Error Message:[Directory not found: '../data']
